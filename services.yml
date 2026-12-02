@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2026-12-01">
+  <shop>
+    <name>Водный мастер</name>
+    <company>Водный мастер</company>
+    <url>https://vodnyymaster.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Бурение и ремонт скважин</category>
+      <category id="2">Водоснабжение частного дома</category>
+      <category id="3">Отопление и комплексные решения</category>
+    </categories>
+    <offers>
+
+      <offer id="drill-water" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>5000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Бурение скважин на воду — цена за метр</name>
+        <description>Бурим скважины на песок, как правило, до 30–40 метров, компактной техникой без порчи насаждений на участке. Итоговую стоимость фиксируем в договоре до начала работ. Выезд инженера и смета бесплатно.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/bd8a1622f9df42c6bd3c7298f3f716f1.webp</picture>
+      </offer>
+
+      <offer id="drill-abyssinian" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Бурение абиссинской скважины</name>
+        <description>Абиссинская скважина обычно глубиной 8–20 метров, делаем за один день. Вода появляется в день работ, участок остаётся чистым.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/77aa695fe4c54d94882dfab91dc366bc.webp</picture>
+      </offer>
+
+      <offer id="drill-exploratory" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>15000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Разведывательное бурение</name>
+        <description>Пробная скважина, чтобы узнать глубину залегания воды до основных работ. Помогает не переплачивать за лишние метры.</description>
+      </offer>
+
+      <offer id="well-clean-airlift" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>30000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Чистка скважины аэрлифтом (глубина до 30 м)</name>
+        <description>Промываем ствол воздухом без химии и разбора оборудования: вымываем ил, песок и налёт, возвращаем чистую воду и нормальный напор. Для скважин глубиной до 30 метров стоимость фиксированная.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/73e0a56586f14876aa100f6ef1e264ee.webp</picture>
+      </offer>
+
+      <offer id="well-repair" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>7000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Ремонт скважин и замена насоса</name>
+        <description>Диагностика, извлечение застрявших насосов специальным ловителем без разрушения обсадной трубы, замена насоса и оголовка.</description>
+      </offer>
+
+      <offer id="water-supply-house" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Водоснабжение дома от скважины</name>
+        <description>Монтируем кессон или скважинный адаптер, укладываем магистраль ниже глубины промерзания, ставим греющий кабель и утепление. Смету фиксируем в договоре.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/bb7ce2946d234110a14816f1c47dce7b.webp</picture>
+      </offer>
+
+      <offer id="water-from-well" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>25000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Подвод воды от колодца</name>
+        <description>Копаем траншею, устанавливаем насос, монтируем греющий кабель для зимнего водопровода. Если труба перемёрзла — приедем и отогреем без разбора пола.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/f7d4ad78b3e840299587696a5314cd22.webp</picture>
+      </offer>
+
+      <offer id="pump-install" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>8500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Монтаж насосного оборудования</name>
+        <description>Подключаем гидроаккумулятор, насосную станцию, реле давления и фильтры очистки. Настраиваем давление под количество точек разбора.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/11855d1cb10d479d83004fc95480dafa.webp</picture>
+      </offer>
+
+      <offer id="pipe-repair" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>3000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Ремонт водопроводных труб</name>
+        <description>Находим скрытые утечки, меняем повреждённые участки, паяем полипропилен. Работы по договору с гарантией до 3 лет.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/67ba98d0a6b54c1a9c11839b23779a81.webp</picture>
+      </offer>
+
+      <offer id="pp-weld-20" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>250</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Пайка полипропиленовых труб, 20 мм — цена за метр</name>
+        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 20 мм. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽. Скрытая прокладка в штробе — коэффициент 1,3.</description>
+      </offer>
+
+      <offer id="pp-weld-25" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Пайка полипропиленовых труб, 25 мм — цена за метр</name>
+        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 25 мм. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽.</description>
+      </offer>
+
+      <offer id="pp-weld-32" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>350</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Пайка полипропиленовых труб, 32 мм — цена за метр</name>
+        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 32 мм. Уголки и муфты считаются отдельно.</description>
+      </offer>
+
+      <offer id="pp-weld-40" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Пайка полипропиленовых труб, 40 мм — цена за метр</name>
+        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 40 мм. Уголки и муфты считаются отдельно.</description>
+      </offer>
+
+      <offer id="turnkey-water-heat" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>120000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Водоснабжение и отопление под ключ</name>
+        <description>Проектируем и запускаем автономные инженерные сети частного дома: водоснабжение, отопление, опрессовка и пусконаладка. Работаем по договору, гарантия до 3 лет.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/5662540a26e1404c86c0ddb8113a0c99.webp</picture>
+      </offer>
+
+      <offer id="heating-install" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>45000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Монтаж отопления в частном доме</name>
+        <description>Устанавливаем котёл, разводим контуры, вешаем радиаторы и монтируем тёплый пол. Обвязка котла и гидравлический расчёт считаются отдельно.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/eb6abb9809634af1b96aefb7ec827f96.webp</picture>
+      </offer>
+
+      <offer id="boiler-repair" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>4000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Ремонт котлов и радиаторов</name>
+        <description>Чистим теплообменники, устраняем завоздушивание, меняем потёкшие секции батарей, проводим гидропневматическую промывку системы.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/071d22172161476dbdcb0ba53bb98ef2.webp</picture>
+      </offer>
+
+      <offer id="winter-conservation" available="true">
+        <url>https://vodnyymaster.ru/</url>
+        <price>6000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Консервация дома на зиму</name>
+        <description>Сливаем воду из труб, котла и бойлера, продуваем систему компрессором — трубы и радиаторы не рвёт морозом. Цена зависит от площади дома.</description>
+        <picture>https://verstka-sites.s3.cloud.ru/assets/7419/fe74cbbf24f54a49a35b9224e935785e.webp</picture>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
