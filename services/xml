@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01">
+<yml_catalog date="2026-12-03">
   <shop>
     <name>Водный мастер</name>
     <company>Водный мастер</company>
@@ -21,7 +21,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <name>Бурение скважин на воду — цена за метр</name>
-        <description>Бурим скважины на песок, как правило, до 30–40 метров, компактной техникой без порчи насаждений на участке. Итоговую стоимость фиксируем в договоре до начала работ. Выезд инженера и смета бесплатно.</description>
+        <description>Бурим скважины на песок, как правило, до 30–40 метров. Итоговую стоимость фиксируем в договоре до начала работ. Выезд инженера и смета бесплатно.</description>
+        <param name="Вид услуги">Бурение скважин</param>
+        <param name="Цена указана">за метр</param>
+        <param name="Выезд инженера">бесплатно</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/bd8a1622f9df42c6bd3c7298f3f716f1.webp</picture>
       </offer>
 
@@ -32,6 +36,10 @@
         <categoryId>1</categoryId>
         <name>Бурение абиссинской скважины</name>
         <description>Абиссинская скважина обычно глубиной 8–20 метров, делаем за один день. Вода появляется в день работ, участок остаётся чистым.</description>
+        <param name="Вид услуги">Бурение скважин</param>
+        <param name="Цена указана">от</param>
+        <param name="Срок работ">1 день</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/77aa695fe4c54d94882dfab91dc366bc.webp</picture>
       </offer>
 
@@ -42,6 +50,9 @@
         <categoryId>1</categoryId>
         <name>Разведывательное бурение</name>
         <description>Пробная скважина, чтобы узнать глубину залегания воды до основных работ. Помогает не переплачивать за лишние метры.</description>
+        <param name="Вид услуги">Бурение скважин</param>
+        <param name="Цена указана">фиксированная</param>
+        <param name="Выезд инженера">бесплатно</param>
       </offer>
 
       <offer id="well-clean-airlift" available="true">
@@ -50,7 +61,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
         <name>Чистка скважины аэрлифтом (глубина до 30 м)</name>
-        <description>Промываем ствол воздухом без химии и разбора оборудования: вымываем ил, песок и налёт, возвращаем чистую воду и нормальный напор. Для скважин глубиной до 30 метров стоимость фиксированная.</description>
+        <description>Промываем ствол воздухом без химии и разбора оборудования: вымываем ил, песок и налёт, возвращаем чистую воду и нормальный напор.</description>
+        <param name="Вид услуги">Чистка скважин</param>
+        <param name="Цена указана">фиксированная</param>
+        <param name="Глубина скважины">до 30 м</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/73e0a56586f14876aa100f6ef1e264ee.webp</picture>
       </offer>
 
@@ -61,6 +76,9 @@
         <categoryId>1</categoryId>
         <name>Ремонт скважин и замена насоса</name>
         <description>Диагностика, извлечение застрявших насосов специальным ловителем без разрушения обсадной трубы, замена насоса и оголовка.</description>
+        <param name="Вид услуги">Ремонт скважин</param>
+        <param name="Цена указана">от</param>
+        <param name="Гарантия">до 3 лет</param>
       </offer>
 
       <offer id="water-supply-house" available="true">
@@ -69,7 +87,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Водоснабжение дома от скважины</name>
-        <description>Монтируем кессон или скважинный адаптер, укладываем магистраль ниже глубины промерзания, ставим греющий кабель и утепление. Смету фиксируем в договоре.</description>
+        <description>Монтируем кессон или скважинный адаптер, укладываем магистраль ниже глубины промерзания, ставим греющий кабель и утепление.</description>
+        <param name="Вид услуги">Водоснабжение дома</param>
+        <param name="Цена указана">от</param>
+        <param name="Выезд инженера">бесплатно</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/bb7ce2946d234110a14816f1c47dce7b.webp</picture>
       </offer>
 
@@ -79,7 +101,10 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Подвод воды от колодца</name>
-        <description>Копаем траншею, устанавливаем насос, монтируем греющий кабель для зимнего водопровода. Если труба перемёрзла — приедем и отогреем без разбора пола.</description>
+        <description>Копаем траншею, устанавливаем насос, монтируем греющий кабель для зимнего водопровода. Если труба перемёрзла — приедем и отогреем.</description>
+        <param name="Вид услуги">Водоснабжение дома</param>
+        <param name="Цена указана">от</param>
+        <param name="Сезонность">круглый год</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/f7d4ad78b3e840299587696a5314cd22.webp</picture>
       </offer>
 
@@ -90,6 +115,9 @@
         <categoryId>2</categoryId>
         <name>Монтаж насосного оборудования</name>
         <description>Подключаем гидроаккумулятор, насосную станцию, реле давления и фильтры очистки. Настраиваем давление под количество точек разбора.</description>
+        <param name="Вид услуги">Монтаж оборудования</param>
+        <param name="Цена указана">от</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/11855d1cb10d479d83004fc95480dafa.webp</picture>
       </offer>
 
@@ -100,6 +128,9 @@
         <categoryId>2</categoryId>
         <name>Ремонт водопроводных труб</name>
         <description>Находим скрытые утечки, меняем повреждённые участки, паяем полипропилен. Работы по договору с гарантией до 3 лет.</description>
+        <param name="Вид услуги">Ремонт водопровода</param>
+        <param name="Цена указана">от</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/67ba98d0a6b54c1a9c11839b23779a81.webp</picture>
       </offer>
 
@@ -109,7 +140,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Пайка полипропиленовых труб, 20 мм — цена за метр</name>
-        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 20 мм. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽. Скрытая прокладка в штробе — коэффициент 1,3.</description>
+        <description>Разводка водопровода в доме. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽. Скрытая прокладка — коэффициент 1,3.</description>
+        <param name="Вид услуги">Пайка труб</param>
+        <param name="Диаметр трубы">20 мм</param>
+        <param name="Цена указана">за метр</param>
+        <param name="Гарантия">до 3 лет</param>
       </offer>
 
       <offer id="pp-weld-25" available="true">
@@ -118,7 +153,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Пайка полипропиленовых труб, 25 мм — цена за метр</name>
-        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 25 мм. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽.</description>
+        <description>Разводка водопровода в доме. Уголки и муфты считаются отдельно: уголок ПНД 450 ₽ за штуку, муфта 400 ₽.</description>
+        <param name="Вид услуги">Пайка труб</param>
+        <param name="Диаметр трубы">25 мм</param>
+        <param name="Цена указана">за метр</param>
+        <param name="Гарантия">до 3 лет</param>
       </offer>
 
       <offer id="pp-weld-32" available="true">
@@ -127,7 +166,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Пайка полипропиленовых труб, 32 мм — цена за метр</name>
-        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 32 мм. Уголки и муфты считаются отдельно.</description>
+        <description>Разводка водопровода в доме. Уголки и муфты считаются отдельно.</description>
+        <param name="Вид услуги">Пайка труб</param>
+        <param name="Диаметр трубы">32 мм</param>
+        <param name="Цена указана">за метр</param>
+        <param name="Гарантия">до 3 лет</param>
       </offer>
 
       <offer id="pp-weld-40" available="true">
@@ -136,7 +179,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
         <name>Пайка полипропиленовых труб, 40 мм — цена за метр</name>
-        <description>Разводка водопровода в доме. Цена за метр трубы диаметром 40 мм. Уголки и муфты считаются отдельно.</description>
+        <description>Разводка водопровода в доме. Уголки и муфты считаются отдельно.</description>
+        <param name="Вид услуги">Пайка труб</param>
+        <param name="Диаметр трубы">40 мм</param>
+        <param name="Цена указана">за метр</param>
+        <param name="Гарантия">до 3 лет</param>
       </offer>
 
       <offer id="turnkey-water-heat" available="true">
@@ -145,7 +192,11 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <name>Водоснабжение и отопление под ключ</name>
-        <description>Проектируем и запускаем автономные инженерные сети частного дома: водоснабжение, отопление, опрессовка и пусконаладка. Работаем по договору, гарантия до 3 лет.</description>
+        <description>Проектируем и запускаем автономные инженерные сети частного дома: водоснабжение, отопление, опрессовка и пусконаладка.</description>
+        <param name="Вид услуги">Комплексные работы</param>
+        <param name="Цена указана">от</param>
+        <param name="Договор">да</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/5662540a26e1404c86c0ddb8113a0c99.webp</picture>
       </offer>
 
@@ -155,7 +206,10 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <name>Монтаж отопления в частном доме</name>
-        <description>Устанавливаем котёл, разводим контуры, вешаем радиаторы и монтируем тёплый пол. Обвязка котла и гидравлический расчёт считаются отдельно.</description>
+        <description>Устанавливаем котёл, разводим контуры, вешаем радиаторы и монтируем тёплый пол. Обвязка котла и гидравлический расчёт отдельно.</description>
+        <param name="Вид услуги">Отопление</param>
+        <param name="Цена указана">от</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/eb6abb9809634af1b96aefb7ec827f96.webp</picture>
       </offer>
 
@@ -166,6 +220,9 @@
         <categoryId>3</categoryId>
         <name>Ремонт котлов и радиаторов</name>
         <description>Чистим теплообменники, устраняем завоздушивание, меняем потёкшие секции батарей, проводим гидропневматическую промывку системы.</description>
+        <param name="Вид услуги">Отопление</param>
+        <param name="Цена указана">от</param>
+        <param name="Гарантия">до 3 лет</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/071d22172161476dbdcb0ba53bb98ef2.webp</picture>
       </offer>
 
@@ -175,7 +232,10 @@
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
         <name>Консервация дома на зиму</name>
-        <description>Сливаем воду из труб, котла и бойлера, продуваем систему компрессором — трубы и радиаторы не рвёт морозом. Цена зависит от площади дома.</description>
+        <description>Сливаем воду из труб, котла и бойлера, продуваем систему компрессором — трубы и радиаторы не рвёт морозом.</description>
+        <param name="Вид услуги">Сервис</param>
+        <param name="Цена указана">от</param>
+        <param name="Сезонность">осень</param>
         <picture>https://verstka-sites.s3.cloud.ru/assets/7419/fe74cbbf24f54a49a35b9224e935785e.webp</picture>
       </offer>
 
